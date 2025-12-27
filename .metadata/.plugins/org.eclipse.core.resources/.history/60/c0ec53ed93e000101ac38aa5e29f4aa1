@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Edit Student</title>
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<h2>Edit Student</h2>
+<form action="/updateStudent" method="post">
+
+<input type="hidden" name="id" th:value="${student.id}"/>
+
+Name:
+<input type="text" name="name" th:value="${student.name}"/>
+<br><br>
+
+
+Course:
+<input type="text" name="course" th:value="${student.course}"/>
+<br><br>
+
+<button type="submit">Update Student</button>
+</form>
+<br>
+
+<a href="/viewStudent">Back</a>
+
+</body>
+</html>

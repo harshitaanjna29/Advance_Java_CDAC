@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>View Student</title>
+</head>
+<body>
+<h2> Student List</h2>
+
+<a href="/logout">Logout</a>
+<br><br>
+
+<table border="1">
+	<tr>
+		<th>ID</th>
+		<th>Name</th>
+		<th>Course</th>
+	</tr>
+	
+	<tr th:each="s:${student}">
+		<td th:text="${s.id}"></td>
+		<td th:text="${s.name}"></td>
+		<td th:text="${s.course}"></td>
+	</tr>
+	
+</table>
+<a href="/addStudent">Add New Student</a>
+
+
+
+
+</body>
+</html>

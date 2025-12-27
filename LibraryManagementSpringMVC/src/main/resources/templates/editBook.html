@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Edit Book</title>
+</head>
+<body>
+<h2> Edit Book Here</h2>
+<br><br>
+
+<form action ="updateBook" method="post">
+<input type="hidden" name="id" th:value="${library.id}"/>
+
+Title:
+<input type="text" name="title" th:value="${library.title}"/>
+<br><br>
+Author:
+<input type="text" name="author" th:value="${library.author}"/>
+<br><br>
+Price:
+<input type="number" name="price" th:value="${library.price}"/>
+<br><br>
+<button type="submit">update</button>
+
+
+</form>
+</body>
+</html>
